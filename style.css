@@ -33,3 +33,11 @@ nav a { margin-right: 16px; }
 .features li { padding: 10px 0; border-bottom: 1px solid var(--line); }
 .features b { display: block; }
 .nb { display: inline-block; }
+/* 紹介ページだけ：空 → グリーン → フェアウェイの芝 */
+body.landing {
+  background:
+    url(img/bg-sky.svg) top center / max(100%, 1100px) 330px no-repeat,
+    radial-gradient(ellipse 240px 95px at 50% 205px, #c3e6c8 97%, transparent 100%) no-repeat,
+    repeating-linear-gradient(90deg, #d6ecda 0 90px, #e2f2e5 90px 180px);
+}
+@media (prefers-color-scheme: dark) { body.landing { background: var(--bg); } }
