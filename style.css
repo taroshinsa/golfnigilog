@@ -33,11 +33,18 @@ nav a { margin-right: 16px; }
 .features li { padding: 10px 0; border-bottom: 1px solid var(--line); }
 .features b { display: block; }
 .nb { display: inline-block; }
-/* 紹介ページだけ：空 → グリーン → フェアウェイの芝 */
-body.landing {
-  background:
-    url(img/bg-sky.svg) top center / max(100%, 1100px) 330px no-repeat,
-    radial-gradient(ellipse 240px 95px at 50% 205px, #c3e6c8 97%, transparent 100%) no-repeat,
-    repeating-linear-gradient(90deg, #d6ecda 0 90px, #e2f2e5 90px 180px);
+/* 紹介ページだけ：濃い緑 × 金の等高線（アイコンと同じ色の組み合わせ） */
+body.landing { background: #f5f3ea; overflow-x: hidden; }
+.landing .hero {
+  margin: -32px calc(50% - 50vw) 8px; padding: 48px 20px 56px;
+  background: url(img/bg-contour.svg) center / cover no-repeat, radial-gradient(120% 90% at 50% 0, #1d5a36 0, #0f3d22 60%, #0a2e19 100%);
+  color: #eef3ee; border-bottom: 3px solid #c9a94f;
 }
+.landing .hero .icon { box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+.landing .hero .appname { color: #d8bd6a; letter-spacing: .2em; font-size: .85rem; }
+.landing .hero h1 { color: #ffffff; letter-spacing: .04em; }
+.landing .hero p { color: #d5e2d8; }
+.landing .store { background: #ffffff; color: #0f3d22; }
+.landing .store.soon { background: transparent; color: #eef3ee; border: 1px solid rgba(238,243,238,.5); opacity: 1; }
+.landing h2 { border-left-color: #c9a94f; }
 @media (prefers-color-scheme: dark) { body.landing { background: var(--bg); } }
