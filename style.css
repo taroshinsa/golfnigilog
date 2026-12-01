@@ -42,9 +42,9 @@ body.landing { background: #f5f3ea; overflow-x: hidden; }
 }
 .landing .hero .icon { box-shadow: 0 8px 24px rgba(0,0,0,.35); }
 .landing .hero .appname { color: #d8bd6a; letter-spacing: .2em; font-size: .85rem; }
-.landing .hero h1 { color: #ffffff; letter-spacing: .04em; }
+.landing .hero h1 { color: #e2c674; letter-spacing: .04em; }
 .landing .hero p { color: #d5e2d8; }
-.landing .store { background: #ffffff; color: #0f3d22; }
+.landing .store { background: #d8bd6a; color: #0b2e19; }
 .landing .store.soon { background: transparent; color: #eef3ee; border: 1px solid rgba(238,243,238,.5); opacity: 1; }
 .landing h2 { border-left-color: #c9a94f; }
 @media (prefers-color-scheme: dark) { body.landing { background: var(--bg); } }
