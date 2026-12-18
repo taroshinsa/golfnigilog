@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body class="landing">
 <main>
@@ -41,6 +41,25 @@
   <img src="img/5-result.jpg" alt="結果発表の画面" loading="lazy">
   <img src="img/6-cross.jpg" alt="別組ニギの入力画面" loading="lazy">
 </div>
+
+<h2 id="rules">オリンピックの遊び方</h2>
+<p>グリーンの上で競う、ゴルフ仲間のおなじみのゲームです。</p>
+<ol class="rules">
+  <li>全員のボールがグリーンに乗ったら、カップから遠い人から順にパットします。</li>
+  <li>最初にカップインした人が<b>金（4点）</b>、2番目が<b>銀（3点）</b>、3番目が<b>銅（2点）</b>、4番目が<b>鉄（1点）</b>です。</li>
+  <li>グリーンの外から直接入れたら<b>ダイヤ（5点）</b>です。</li>
+  <li>盛り上げたいホールでは、点数を<b>ダブル（2倍）・トリプル（3倍）</b>にできます。</li>
+  <li>細かいルールは仲間内で決めてください（例：<b>3パットでマイナス</b>、OB でマイナス）。アプリでは、マイナスも1〜5点で入れられます。</li>
+</ol>
+<h3>点数の計算</h3>
+<p>それぞれの「自分の点数 × 人数 − 全員の点数の合計」が、その人の結果です。全員の結果を足すと、必ず0になります。</p>
+<p class="meta">例：4人で A 10点・B 6点・C 3点・D 1点（合計20点）のとき</p>
+<table class="calc">
+  <tr><th>A</th><td>10 × 4 − 20</td><td class="plus">＋20</td></tr>
+  <tr><th>B</th><td>6 × 4 − 20</td><td class="plus">＋4</td></tr>
+  <tr><th>C</th><td>3 × 4 − 20</td><td class="minus">−8</td></tr>
+  <tr><th>D</th><td>1 × 4 − 20</td><td class="minus">−16</td></tr>
+</table>
 
 <h2>主な機能</h2>
 <ul class="features">
@@ -79,7 +98,7 @@
 <h2>ゴルフ場データについて</h2>
 <p class="meta">内蔵のゴルフ場データ © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>（ODbL）</p>
 
-<nav><a href="./">ホーム</a><a href="#support">サポート</a><a href="privacy.html">プライバシーポリシー</a></nav>
+<nav><a href="./">ホーム</a><a href="#rules">遊び方</a><a href="#support">サポート</a><a href="privacy.html">プライバシーポリシー</a></nav>
 </main>
 </body>
 </html>
