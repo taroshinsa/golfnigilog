@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ゴルフニギログ - 仲間との対戦成績</title>
-<meta name="description" content="いつものゴルフ仲間の中で、あなたの最大のライバルは誰だ！？ オリンピックの点数をタップで記録して、相手ごとの対戦成績や得意なゴルフ場を見えるようにするアプリです。">
+<title>ゴルフニギログ｜ゴルフのオリンピック精算・対戦成績・写真判定アプリ</title>
+<meta name="description" content="ゴルフのオリンピック（握り）の点数をタップで記録し、精算の目安を自動で計算。相手ごとの対戦成績や年間ランキングで、仲間内の最大のライバルが見えてきます。新機能の写真判定で「どっちが遠い？」もカメラで正確に。iPhone・Android対応。">
+<link rel="canonical" href="https://taroshinsa.github.io/golfnigilog/">
 <!-- LINE・X・メッセージでリンクを送ったときに、画像つきのカードで出すための設定 -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ゴルフニギログ">
-<meta property="og:title" content="ゴルフニギログ｜最大のライバルは誰だ！？">
-<meta property="og:description" content="オリンピックの点数をタップで記録するだけで、仲間との対戦成績や得意なゴルフ場が見えてくるアプリ。iPhone・Android対応。">
+<meta property="og:title" content="ゴルフニギログ｜最大のライバルは誰だ！？ オリンピック精算・対戦成績">
+<meta property="og:description" content="ゴルフのオリンピックをタップで記録して、精算の目安と仲間との対戦成績を自動で集計。写真判定で「どっちが遠い？」もカメラで決着。iPhone・Android対応。">
 <meta property="og:url" content="https://taroshinsa.github.io/golfnigilog/">
 <meta property="og:image" content="https://taroshinsa.github.io/golfnigilog/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,6 +19,27 @@
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css?v=4">
+<!-- 検索エンジンにアプリの情報を伝える（構造化データ） -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ゴルフニギログ",
+  "alternateName": "ゴルフニギログ - オリンピック対戦成績",
+  "description": "ゴルフのオリンピック（握り）の点数をタップで記録し、精算の目安を自動で計算。相手ごとの対戦成績・年間ランキング・ゴルフ場ごとの成績を集計し、写真判定でカップからどちらのボールが遠いかをカメラで測れるアプリ。",
+  "applicationCategory": "SportsApplication",
+  "operatingSystem": "iOS, Android",
+  "inLanguage": "ja",
+  "url": "https://taroshinsa.github.io/golfnigilog/",
+  "image": "https://taroshinsa.github.io/golfnigilog/img/og.jpg",
+  "screenshot": "https://taroshinsa.github.io/golfnigilog/img/1-home.jpg",
+  "installUrl": [
+    "https://apps.apple.com/jp/app/id6839509558",
+    "https://play.google.com/store/apps/details?id=com.saero.golfnigilog"
+  ],
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}
+}
+</script>
 </head>
 <body class="landing">
 <main>
@@ -34,12 +56,13 @@
 </section>
 
 <div class="shots" aria-label="アプリの画面">
-  <img src="img/1-home.jpg" alt="ホーム画面" loading="lazy">
-  <img src="img/2-rival.jpg" alt="相手ごとの対戦成績" loading="lazy">
-  <img src="img/3-courses.jpg" alt="ゴルフ場ごとの集計" loading="lazy">
-  <img src="img/4-round.jpg" alt="ラウンド中の入力画面" loading="lazy">
-  <img src="img/5-result.jpg" alt="結果発表の画面" loading="lazy">
-  <img src="img/6-cross.jpg" alt="別組ニギの入力画面" loading="lazy">
+  <img src="img/1-home.jpg" alt="ホーム画面（今年度の成績）" loading="lazy">
+  <img src="img/2-ranking.jpg" alt="仲間内の対人ランキング" loading="lazy">
+  <img src="img/3-round.jpg" alt="ラウンド中の入力画面" loading="lazy">
+  <img src="img/4-result.jpg" alt="QRコード付きの結果発表の画面" loading="lazy">
+  <img src="img/5-judge-measure.jpg" alt="写真判定でボールまでの距離を測る画面" loading="lazy">
+  <img src="img/6-courses.jpg" alt="ゴルフ場ごとの集計" loading="lazy">
+  <img src="img/7-cross.jpg" alt="別組ニギの入力画面" loading="lazy">
 </div>
 
 <h2 id="rules">オリンピックの遊び方</h2>
@@ -63,17 +86,19 @@
 
 <h2>主な機能</h2>
 <ul class="features">
+  <li><b>写真判定（どっちが遠い？）</b>カメラで正確に。カップの真上に立ってボールをタップするだけで、カップからの距離を測って遠い順（打つ順）に並べます。2〜4人のボールを順に測れるので、金・銀・銅・鉄を決めるときの「どっちが先？」がすっきりします。差がとても小さいときは「参考」と出ます。撮った写真はすぐに消し、保存も送信もしません。正確さを確かめたのはカップから7mまでです。</li>
   <li><b>相手ごとの対戦成績</b>一緒に回った相手ごとに、勝ち越しか負け越しか、◯勝◯敗かがひと目でわかります。</li>
   <li><b>仲間内のランキング</b>対人ランキングで、仲間の中での自分の位置がわかります。</li>
   <li><b>得意なゴルフ場</b>ゴルフ場ごとの集計で、相性のいいコースと苦手なコースが見えてきます。</li>
   <li><b>ラウンド中はタップするだけ</b>金・銀・銅・鉄・ダイヤを大きなボタンで入力。途中で閉じても続きから再開できます。</li>
   <li><b>別組の仲間との勝負も記録</b>同じ組ではない人との勝ち負けも入れられます。通算成績と相手ごとの対戦成績に入ります。</li>
-  <li><b>ラウンドの終わりに結果発表</b>一人ひとりの成績を自動で計算。結果は画像にして仲間と共有できます。あとから日付・ゴルフ場・点数を直すこともできます。</li>
+  <li><b>ラウンドの終わりに結果発表</b>一人ひとりの成績を自動で計算。結果は QR コード付きの画像にして、LINE などで仲間と共有できます。あとから日付・ゴルフ場・点数を直すこともできます。</li>
   <li><b>仲間にアプリを紹介</b>設定の「友達に教える」から、LINE などでゴルフ仲間にアプリを紹介できます。</li>
   <li><b>電波がなくても使える</b>データはすべて端末の中に保存します。アカウント登録は不要です。</li>
 </ul>
 
-<h2>Pro（買い切り・¥300）</h2>
+<h2>Pro（買い切り・年内 ¥300、新年から ¥500）</h2>
+<p>Pro は買い切りです。2026年12月31日までは ¥300、2027年1月1日から ¥500 になります。すでに Pro を買った人は、追加の支払いなしでそのまま使えます。</p>
 <p>最初の5ラウンドは、すべての機能を無料で使えます。その後は Pro で、通算成績、対人ランキングの全員表示、相手ごとの対戦成績、年度ごと・ゴルフ場ごとの集計、全履歴、近くのゴルフ場の検索が使えます。</p>
 <p class="meta">点数の入力と結果発表は、Pro を買わなくてもずっと使えます。アプリの中でお金の支払いや受け取りはできません。</p>
 
